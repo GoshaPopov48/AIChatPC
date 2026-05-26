@@ -1,0 +1,47 @@
+# Секреты и конфигурация
+.env
+
+# Базы данных
+*.db
+chat_cache.db
+
+# Логи
+logs/
+src/logs/
+*.log
+
+# Экспорты
+exports/
+src/exports/
+
+# Сборка и бинарники
+build/
+bin/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Виртуальное окружение
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Тестовые файлы
+src/test_imports.py
